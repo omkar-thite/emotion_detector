@@ -23,7 +23,7 @@ This project implements a Convolutional Neural Network (CNN) to classify facial 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/emotion_detector.git
+git clone https://github.com/omkar-thite/emotion_detector.git
 cd emotion_detector
 
 # Install dependencies (using uv)
